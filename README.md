@@ -11,8 +11,8 @@ Here are some recent and important revisions. 👉 [Complete list of results](RE
 **Key:** 📄: table, 📈: time plot, 🧠: memory plot
 
 <!-- START table -->
-- [Most recent  pystats on main (49a344e)](results/bm-20261127-3.16.0a2%2Bdev-49a344e/bm-20261127-ripley-x86_64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-pystats.md)
-- [Most recent PYTHON_UOPS pystats on main (49a344e)](results/bm-20261127-3.16.0a2%2Bdev-49a344e-PYTHON_UOPS/bm-20261127-ripley-x86_64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-pystats.md)
+- [Most recent  pystats on main (31ed3ef)](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef/bm-20261129-ripley-x86_64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-pystats.md)
+- [Most recent PYTHON_UOPS pystats on main (31ed3ef)](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-PYTHON_UOPS/bm-20261129-ripley-x86_64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-pystats.md)
 
 ## unknown x86_64 (linux)
 | date | fork/ref | hash/flags | vs. 3.11.0: | vs. 3.12.0: | vs. 3.13.0: | vs. base: |
@@ -22,22 +22,22 @@ Here are some recent and important revisions. 👉 [Complete list of results](RE
 ## linux aarch64 (blueberry)
 | date | fork/ref | hash/flags | vs. 3.11.0: | vs. 3.12.0: | vs. 3.13.0: | vs. base: |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
+| [2026-11-29](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT) | python/31ed3efd552afc14b4f3 | 31ed3ef (JIT) |  |  |  | 1.013x ↑<br>[📄](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT/bm-20261129-blueberry-aarch64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-vs-base.md)[📈](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT/bm-20261129-blueberry-aarch64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-vs-base.svg)[🧠](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT/bm-20261129-blueberry-aarch64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-vs-base-mem.svg) |
+| [2026-11-29](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef) | python/31ed3efd552afc14b4f3 | 31ed3ef |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT) | python/49a344e67cd81fdf5bd1 | 49a344e (JIT) |  |  |  | 1.025x ↑<br>[📄](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT/bm-20261127-blueberry-aarch64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-vs-base.md)[📈](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT/bm-20261127-blueberry-aarch64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-vs-base.svg)[🧠](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT/bm-20261127-blueberry-aarch64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-vs-base-mem.svg) |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-49a344e) | python/49a344e67cd81fdf5bd1 | 49a344e |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT) | python/5dbe2ac850b7b180685e | 5dbe2ac (JIT) |  |  |  | 1.010x ↑<br>[📄](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT/bm-20261127-blueberry-aarch64-python-5dbe2ac850b7b180685e-3.16.0a2%2Bdev-5dbe2ac-vs-base.md)[📈](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT/bm-20261127-blueberry-aarch64-python-5dbe2ac850b7b180685e-3.16.0a2%2Bdev-5dbe2ac-vs-base.svg)[🧠](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT/bm-20261127-blueberry-aarch64-python-5dbe2ac850b7b180685e-3.16.0a2%2Bdev-5dbe2ac-vs-base-mem.svg) |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac) | python/5dbe2ac850b7b180685e | 5dbe2ac |  |  |  |  |
-| [2026-11-25](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT) | python/87fc280d3129ff521d08 | 87fc280 (JIT) |  |  |  | 1.013x ↑<br>[📄](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT/bm-20261125-blueberry-aarch64-python-87fc280d3129ff521d08-3.16.0a2%2Bdev-87fc280-vs-base.md)[📈](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT/bm-20261125-blueberry-aarch64-python-87fc280d3129ff521d08-3.16.0a2%2Bdev-87fc280-vs-base.svg)[🧠](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT/bm-20261125-blueberry-aarch64-python-87fc280d3129ff521d08-3.16.0a2%2Bdev-87fc280-vs-base-mem.svg) |
-| [2026-11-25](results/bm-20261125-3.16.0a2%2Bdev-87fc280) | python/87fc280d3129ff521d08 | 87fc280 |  |  |  |  |
 
 ## linux x86_64 (ripley)
 | date | fork/ref | hash/flags | vs. 3.11.0: | vs. 3.12.0: | vs. 3.13.0: | vs. base: |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
+| [2026-11-29](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT) | python/31ed3efd552afc14b4f3 | 31ed3ef (JIT) |  |  |  | 1.088x ↑<br>[📄](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT/bm-20261129-ripley-x86_64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-vs-base.md)[📈](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT/bm-20261129-ripley-x86_64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-vs-base.svg)[🧠](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT/bm-20261129-ripley-x86_64-python-31ed3efd552afc14b4f3-3.16.0a2%2Bdev-31ed3ef-vs-base-mem.svg) |
+| [2026-11-29](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef) | python/31ed3efd552afc14b4f3 | 31ed3ef |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT) | python/49a344e67cd81fdf5bd1 | 49a344e (JIT) |  |  |  | 1.089x ↑<br>[📄](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT/bm-20261127-ripley-x86_64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-vs-base.md)[📈](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT/bm-20261127-ripley-x86_64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-vs-base.svg)[🧠](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT/bm-20261127-ripley-x86_64-python-49a344e67cd81fdf5bd1-3.16.0a2%2Bdev-49a344e-vs-base-mem.svg) |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-49a344e) | python/49a344e67cd81fdf5bd1 | 49a344e |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT) | python/5dbe2ac850b7b180685e | 5dbe2ac (JIT) |  |  |  | 1.087x ↑<br>[📄](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT/bm-20261127-ripley-x86_64-python-5dbe2ac850b7b180685e-3.16.0a2%2Bdev-5dbe2ac-vs-base.md)[📈](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT/bm-20261127-ripley-x86_64-python-5dbe2ac850b7b180685e-3.16.0a2%2Bdev-5dbe2ac-vs-base.svg)[🧠](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT/bm-20261127-ripley-x86_64-python-5dbe2ac850b7b180685e-3.16.0a2%2Bdev-5dbe2ac-vs-base-mem.svg) |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac) | python/5dbe2ac850b7b180685e | 5dbe2ac |  |  |  |  |
-| [2026-11-25](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT) | python/87fc280d3129ff521d08 | 87fc280 (JIT) |  |  |  | 1.084x ↑<br>[📄](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT/bm-20261125-ripley-x86_64-python-87fc280d3129ff521d08-3.16.0a2%2Bdev-87fc280-vs-base.md)[📈](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT/bm-20261125-ripley-x86_64-python-87fc280d3129ff521d08-3.16.0a2%2Bdev-87fc280-vs-base.svg)[🧠](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT/bm-20261125-ripley-x86_64-python-87fc280d3129ff521d08-3.16.0a2%2Bdev-87fc280-vs-base-mem.svg) |
-| [2026-11-25](results/bm-20261125-3.16.0a2%2Bdev-87fc280) | python/87fc280d3129ff521d08 | 87fc280 |  |  |  |  |
 
 ## windows amd64 (prometheus)
 | date | fork/ref | hash/flags | vs. 3.11.0: | vs. 3.12.0: | vs. 3.13.0: | vs. base: |
@@ -49,12 +49,12 @@ Here are some recent and important revisions. 👉 [Complete list of results](RE
 ## darwin arm64 (jones)
 | date | fork/ref | hash/flags | vs. 3.11.0: | vs. 3.12.0: | vs. 3.13.0: | vs. base: |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
+| [2026-11-29](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-TAILCALL) | python/31ed3efd552afc14b4f3 | 31ed3ef (TAILCALL) |  |  |  |  |
+| [2026-11-29](results/bm-20261129-3.16.0a2%2Bdev-31ed3ef-JIT%2CTAILCALL) | python/31ed3efd552afc14b4f3 | 31ed3ef (JIT) (TAILCALL) |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-49a344e-TAILCALL) | python/49a344e67cd81fdf5bd1 | 49a344e (TAILCALL) |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-49a344e-JIT%2CTAILCALL) | python/49a344e67cd81fdf5bd1 | 49a344e (JIT) (TAILCALL) |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-TAILCALL) | python/5dbe2ac850b7b180685e | 5dbe2ac (TAILCALL) |  |  |  |  |
 | [2026-11-27](results/bm-20261127-3.16.0a2%2Bdev-5dbe2ac-JIT%2CTAILCALL) | python/5dbe2ac850b7b180685e | 5dbe2ac (JIT) (TAILCALL) |  |  |  |  |
-| [2026-11-25](results/bm-20261125-3.16.0a2%2Bdev-87fc280-TAILCALL) | python/87fc280d3129ff521d08 | 87fc280 (TAILCALL) |  |  |  |  |
-| [2026-11-25](results/bm-20261125-3.16.0a2%2Bdev-87fc280-JIT%2CTAILCALL) | python/87fc280d3129ff521d08 | 87fc280 (JIT) (TAILCALL) |  |  |  |  |
 
 
 <!-- END table -->
